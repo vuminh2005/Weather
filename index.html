@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Weather App</h1>
+
+    <!-- Form tìm kiếm + nút vị trí hiện tại + toggle đơn vị -->
+    <form id="weather-form" class="form">
+      <label for="city-input" class="sr-only">Nhập tên thành phố</label>
+      <input id="city-input" type="text" placeholder="Nhập tên thành phố (ví dụ: Hanoi, London)" required />
+
+      <div class="controls-row">
+        <div class="button-row">
+          <button type="submit" class="btn btn-primary">Xem thời tiết</button>
+          <button type="button" id="current-location-btn" class="btn btn-secondary">Vị trí hiện tại</button>
+        </div>
+
+        <div class="unit-toggle" aria-label="Chọn đơn vị nhiệt độ">
+          <button type="button" id="unit-c" class="unit-btn">°C</button>
+          <button type="button" id="unit-f" class="unit-btn">°F</button>
+        </div>
+      </div>
+    </form>
+
+    <!-- Nơi hiển thị kết quả / lỗi -->
+    <div id="weather-result" class="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
